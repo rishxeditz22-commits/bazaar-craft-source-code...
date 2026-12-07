@@ -1,0 +1,6 @@
+{
+  "name": "BazaarCraft 3D — Supermarket Simulator",
+  "description": "A first-person 3D supermarket management simulator with manual checkout, delivery trucks, box physics, NPC basket shopping, shop customization, and cooperative multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
